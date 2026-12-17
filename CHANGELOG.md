@@ -2,6 +2,23 @@
 
 Release Please writes this file from conventional commit messages (`feat:`, `fix:`, `perf:`, `docs:`).
 
+## [0.7.0](https://github.com/oliexe/paseo-bots/compare/v0.6.2...v0.7.0) (2026-12-17)
+
+
+### Features
+
+* add Agent steps detail level (Simple, Standard, Detailed) to bot chats ([#57](https://github.com/oliexe/paseo-bots/issues/57)) ([8fa45bb](https://github.com/oliexe/paseo-bots/commit/8fa45bb0edf5678bc1b3219df33a1e8aabb7045a))
+* add Paseo-style model, thinking and mode controls to bot composer ([#56](https://github.com/oliexe/paseo-bots/issues/56)) ([4a822a9](https://github.com/oliexe/paseo-bots/commit/4a822a93047fafa64085904a2704e350f10c1e8e))
+* show delegated subagents track in bot chats ([#71](https://github.com/oliexe/paseo-bots/issues/71)) ([82d4645](https://github.com/oliexe/paseo-bots/commit/82d464541d952a8efe582fff22d49e20dcb2bc4c))
+* show waiting status for chats awaiting delegated work ([#70](https://github.com/oliexe/paseo-bots/issues/70)) ([bf85b01](https://github.com/oliexe/paseo-bots/commit/bf85b01ac2d007c31ef6a4cf4edfb62541093bbe))
+* support drag-and-drop chat reordering in manual sort mode ([#62](https://github.com/oliexe/paseo-bots/issues/62)) ([0abe435](https://github.com/oliexe/paseo-bots/commit/0abe435631730ea7bce4ec0f4df19f3546f9e7e9))
+* warn when an open chat no longer matches its bot's settings ([#68](https://github.com/oliexe/paseo-bots/issues/68)) ([aa80650](https://github.com/oliexe/paseo-bots/commit/aa80650b99968d6ceb1b5ccf52b970d7f443c100)), closes [#54](https://github.com/oliexe/paseo-bots/issues/54)
+
+
+### Bug fixes
+
+* start the paseo, claude and codex CLIs on Windows ([#74](https://github.com/oliexe/paseo-bots/issues/74)) ([19f9c2f](https://github.com/oliexe/paseo-bots/commit/19f9c2f063dc5a59cb5495eda982330087ada07c)), closes [#73](https://github.com/oliexe/paseo-bots/issues/73)
+
 ## [0.6.2](https://github.com/oliexe/paseo-bots/compare/v0.6.1...v0.6.2) (2026-12-16)
 
 
